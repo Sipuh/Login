@@ -1,0 +1,148 @@
+@import url('font.css');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Silkscreen", sans-serif;
+}
+a {
+    text-decoration: none;
+    color: rgb(148, 148, 148);
+    cursor: pointer;
+}
+button {
+    cursor: pointer;
+}
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: rgb(43, 42, 44);
+}
+.Login-form {
+    background-color:rgb(32, 32, 32);
+    height: 80vh;
+    width: 70vw;
+    border-radius: 25px;
+    justify-content: flex-end;
+    display: flex;
+    border: 1px solid white;
+}
+.Login-form-input {
+    margin: 15px;
+    padding: 15px;
+    flex-direction: column;
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    margin-right: 50px;
+    height: 90%;
+}
+.Login-form-input input {
+    background-color: rgb(46, 46, 46);
+    border-radius: 5px;
+    padding: 15px;
+    margin-top: 10px;
+    border: none;
+
+}
+.Login-form-input button {
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 50px;
+    color: rgb(0, 0, 0);
+    width: 100%;
+    border: none;
+    padding: 20px;
+}
+.Login-Name {
+    display: flex;
+    gap: 10px; 
+    margin-bottom: 10px;
+}
+.Login-form-input input {
+    width: 100%;    
+    box-sizing: border-box; 
+    margin-top: 25px;
+}
+.Description-Login-Form  span{
+    color: white;
+    font-size: 30px;
+}
+.Description-Login-Form p{
+    color: white;
+    font-size: 16px;
+    margin-top: 10px;
+}
+.password-reset {
+    display: flex;
+    color: white;
+    margin-top: 24px;
+    gap: 20px;
+
+}
+.password-reset button {
+    transform: translateY(-50px);
+    background: none;
+    border: 1px solid white;
+    width: 100%;
+    padding: 15px;
+    color: white;
+}
+.underline-register {
+    color: rgb(78, 78, 78);
+}
+.Description-Login-Form {
+    margin-bottom: 50px;
+}
+.underline-register {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.underline-register::before,
+.underline-register::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #ffffff; /* линия */
+    margin: 0 10px; /* отступы от текста */
+    align-items: center;
+}
+.images-slider {
+    margin: 15px;
+    width: 50%;
+    position: relative;
+}
+.images-slider img {
+    height: 100%;
+    width: 95%;
+    border-radius: 25px;
+    filter: blur(1px);
+    display: block;
+}
+.Memories-picture {
+    position: absolute;    
+    top: 90%;             
+    left: 50%;    
+    transform: translate(-50%, -50%);        
+    color: white;
+    font-size: 24px;
+    text-align: center;
+}
+.line-container {
+    display: flex;       /* располагаем линии в ряд */
+    gap: 20px;           /* расстояние между линиями */
+    justify-content: center; /* по желанию — центрируем весь ряд */
+    align-items: center;
+    margin-top: 30px;
+}
+
+.line {
+    border-radius: 25px;
+    width: 100%;          /* ширина линии */
+    height: 4px;          /* толщина линии */
+    background-color: white; /* цвет линии */
+}
